@@ -1,0 +1,6 @@
+{
+  "name": "Bridgeafriport",
+  "description": "Connecting Global Businesses to African Markets. Ultra-premium market entry, distribution sourcing, and performance-driven sales representation across Africa.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
