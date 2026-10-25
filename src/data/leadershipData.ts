@@ -4,38 +4,32 @@ export interface InstitutionalMetric {
   subtext: string;
 }
 
-export interface CaseStudyItem {
-  id: string;
-  clientRegion: string;
-  clientCountry: string;
-  sector: string;
-  challenge: string;
-  solution: string;
-  outcome: string;
-  market: string;
-  metrics: { label: string; value: string }[];
+export interface ProtectionStep {
+  step: string;
+  title: string;
+  description: string;
 }
 
 export const INSTITUTIONAL_METRICS: InstitutionalMetric[] = [
   {
-    label: 'Facilitated Trade Pipeline',
-    value: '$1.4B+',
-    subtext: 'Cumulative commercial deals, import orders, and distributor contracts structured'
+    label: 'Business Experience',
+    value: 'Since 2004',
+    subtext: 'Years of hands-on trading and distribution experience across West Africa'
   },
   {
-    label: 'Verified Partner Network',
-    value: '3,360+',
-    subtext: 'Directly audited wholesalers, master distributors, and retail procurement groups'
+    label: 'Verified Shortlist',
+    value: '3–5',
+    subtext: 'Distributors on every shortlist, each visited in person'
   },
   {
-    label: 'Core Country Footprint',
-    value: '6 Nations',
-    subtext: 'Nigeria, Ghana, Côte d’Ivoire, Senegal, Togo, Benin + Pan-African expansion'
+    label: 'Country Coverage',
+    value: '5 Countries',
+    subtext: 'Nigeria, Ghana, Côte d’Ivoire, Togo, Benin'
   },
   {
-    label: 'Global Origin Regions',
-    value: '6 Continents',
-    subtext: 'Serving manufacturers from Asia, Europe, North & South America, Middle East, Oceania'
+    label: 'Time to Shortlist',
+    value: '8–10 Weeks',
+    subtext: 'From signed agreement to your verified distributor shortlist'
   }
 ];
 
@@ -52,91 +46,62 @@ export const OPERATING_TENETS = [
   },
   {
     number: '03',
-    title: 'In-Market Executive Presence',
-    description: 'We operate through experienced on-the-ground commercial directors living in Lagos, Accra, Abidjan, and Dakar—navigating complex local customs, distributor dynamics, and regulatory nuances.'
+    title: 'In-Market Presence',
+    description: 'Offices in Lagos and Lomé, with teams in Accra, Abidjan and Cotonou. Our people know the local markets, the traders, and the tricks to watch for.'
   },
   {
     number: '04',
-    title: 'Institutional Regulatory Rigor',
-    description: 'Zero tolerance for informal trade shortcuts. Every registration, NAFDAC/FDA filing, and customs tariff classification meets the highest standards of international anti-bribery and FCPA compliance.'
+    title: 'No Shortcuts',
+    description: 'We do not pay bribes or use informal routes. Every distributor check and every introduction is documented.'
   }
 ];
 
-export const CASE_STUDIES: CaseStudyItem[] = [
+export const PROTECTION_STEPS: ProtectionStep[] = [
   {
-    id: 'solar-asia',
-    clientRegion: 'East Asia',
-    clientCountry: 'South Korea / China',
-    sector: 'Solar Tech & Commercial Storage',
-    challenge: 'Tier-1 solar manufacturer struggled with unvetted brokers and slow regulatory approval in West Africa.',
-    solution: 'Bridgeafriport conducted on-the-ground market validation, secured SONCAP electrical certification, and screened 14 tier-1 commercial electrical distributors in Lagos and Abuja.',
-    outcome: 'Established 3 exclusive master distributor agreements with $18.5M in year-one off-grid commercial installations.',
-    market: 'Nigeria & Ghana',
-    metrics: [
-      { label: 'Year-One Volume', value: '$18.5M' },
-      { label: 'Time-to-Market', value: '4 Months' },
-      { label: 'Active Retail Nodes', value: '180+' }
-    ]
+    step: '01',
+    title: 'Study Your Market',
+    description: 'We study the market for your product in one country: prices, competing brands, and who really moves the volume.'
   },
   {
-    id: 'pharma-europe',
-    clientRegion: 'Western Europe',
-    clientCountry: 'Germany / Switzerland',
-    sector: 'Specialty Pharmaceuticals',
-    challenge: 'European pharmaceutical laboratory required fast-track regulatory clearance and temperature-controlled distributor networks in Francophone West Africa.',
-    solution: 'Engineered CTD regulatory submissions with AIRP (Côte d’Ivoire) and DPM (Senegal), auditing cold-chain compliance across 8 wholesale pharmaceutical consortiums.',
-    outcome: 'Secured full hospital procurement listings and private pharmacy distribution across Abidjan, Yamoussoukro, Dakar, and Lomé.',
-    market: "Côte d'Ivoire & Senegal",
-    metrics: [
-      { label: 'Regulatory Clearance', value: '100% Approved' },
-      { label: 'Hospital Networks', value: '42 Facilities' },
-      { label: 'Revenue Growth', value: '+140% YoY' }
-    ]
+    step: '02',
+    title: 'Visit Every Distributor',
+    description: 'We find distributors and visit their offices and warehouses in person, more than once.'
   },
   {
-    id: 'machinery-nam',
-    clientRegion: 'North America',
-    clientCountry: 'United States',
-    sector: 'Agri-Processing & Packaging',
-    challenge: 'US manufacturer of food processing machinery had zero brand presence and no local service representation in West Africa.',
-    solution: 'Bridgeafriport acted as dedicated Country Commercial Representative, organizing buyer demonstrations for cocoa, grain, and cassava processing conglomerates.',
-    outcome: 'Secured multi-million dollar capital equipment contracts with 6 premier agribusiness groups and built local certified maintenance partnerships.',
-    market: "Ghana, Côte d'Ivoire & Nigeria",
-    metrics: [
-      { label: 'Equipment Deals', value: '$12.2M' },
-      { label: 'Key Accounts', value: '6 Conglomerates' },
-      { label: 'Local Servicing', value: 'Fully Operational' }
-    ]
+    step: '03',
+    title: 'Check Ownership & Capacity',
+    description: 'We check who owns the property and whether the distributor can actually pay for your goods.'
+  },
+  {
+    step: '04',
+    title: 'Shortlist & Introduce',
+    description: 'You receive a shortlist of 3–5 verified distributors, and we introduce you to them.'
   }
 ];
+
+export const VERIFICATION_STORY =
+  'A foreign manufacturer once extended over USD 1 million in credit to a West African distributor. The "warehouse" he showed them belonged to someone else. Nobody had checked. That is the risk we remove.';
 
 export const ADVISORY_LEADERSHIP = [
   {
-    name: 'Dr. Adebayo Ogunlesi-Cole',
-    role: 'Managing Director & Head of West African Trade Networks',
-    location: 'Lagos & London',
-    bio: 'Former Senior Director at international trade advisory and sovereign investment groups with over 22 years structuring cross-border industrial trade corridors.',
-    tags: ['Cross-Border Finance', 'Industrial Strategy', 'ECOWAS Treaties']
+    name: 'Herbert Okoye',
+    role: 'Founder & Chief Executive Officer',
+    location: 'Lomé',
+    bio: 'In business across West Africa since 2004. Personally oversees every distributor verification before an introduction is made.',
+    tags: ['Distributor Vetting', 'West African Trade', 'Market Entry']
   },
   {
-    name: 'Amélie Kouamé-Mensah',
-    role: 'Director of Francophone Africa & Regulatory Affairs',
-    location: 'Abidjan & Paris',
-    bio: 'Pioneered market-entry roadmaps across Côte d’Ivoire, Senegal, Benin, and Togo, specializing in UEMOA customs harmonization and pharmaceutical registration.',
-    tags: ['UEMOA Compliance', 'Regulatory Law', 'FMCG Channels']
+    name: 'Daniel',
+    role: 'Head of Business Development & Partnerships',
+    location: 'Lomé',
+    bio: 'First point of contact for manufacturers and partner organisations.',
+    tags: ['Manufacturer Relations', 'Partnerships']
   },
   {
-    name: 'Kwame Asante Boateng',
-    role: 'Head of Distributor Sourcing & Commercial Due Diligence',
-    location: 'Accra & Dubai',
-    bio: 'Over 18 years managing wholesale distribution syndicates across West Africa, auditing over 1,000 commercial warehouses and logistics fleets.',
-    tags: ['Distributor Vetting', 'Commercial Negotiations', 'AfCFTA Strategy']
-  },
-  {
-    name: 'Elena Rostova-Chen',
-    role: 'Global Client Partnerships Director (Asia & Americas)',
-    location: 'Singapore & New York',
-    bio: 'Coordinates international corporate relations for manufacturing conglomerates in East Asia, Europe, and North America entering high-growth frontier markets.',
-    tags: ['International Business', 'Joint Ventures', 'Global Exporters']
+    name: 'Field Verification Team',
+    role: 'Lagos, Lomé, Accra, Abidjan, Cotonou',
+    location: 'Nigeria, Togo, Ghana, Côte d’Ivoire, Benin',
+    bio: 'Visits each distributor’s office and warehouse in person, more than once, and checks who owns them.',
+    tags: ['Gift', 'Precious', 'Haiku', 'Kofi', 'Ace', 'Donaire', 'Anthony', 'Selena', 'Shoma']
   }
 ];

@@ -89,7 +89,7 @@ export const Navbar: React.FC<NavbarProps> = ({
           <div className="h-3 w-px bg-slate-800" />
           <div className="flex items-center space-x-4 text-slate-400">
             <span className="flex items-center space-x-1.5">
-              <span className="text-slate-500">LAGOS (HQ):</span>
+              <span className="text-slate-500">LAGOS:</span>
               <span className="text-slate-200">{liveTime.lagos || '18:26'} GMT+1</span>
             </span>
             <span className="text-slate-700">•</span>
@@ -113,7 +113,7 @@ export const Navbar: React.FC<NavbarProps> = ({
         <div className="flex items-center space-x-5">
           <div className="flex items-center space-x-2">
             <span className="text-slate-500">COVERAGE:</span>
-            <span className="text-amber-400 font-semibold">6 NATIONS + PAN-AFRICA</span>
+            <span className="text-amber-400 font-semibold">5 WEST AFRICAN NATIONS</span>
           </div>
           <div className="h-3 w-px bg-slate-800" />
           {/* Language Selector */}

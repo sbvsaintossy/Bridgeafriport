@@ -29,7 +29,7 @@ import { NavPage, ServiceItem, AfricanMarket } from '../types';
 import { SERVICES_LIST } from '../data/servicesData';
 import { AFRICAN_MARKETS, ORIGIN_REGIONS } from '../data/tradeNetworkData';
 import { INDUSTRY_SECTORS } from '../data/sectorsData';
-import { INSTITUTIONAL_METRICS, OPERATING_TENETS, CASE_STUDIES } from '../data/leadershipData';
+import { INSTITUTIONAL_METRICS, OPERATING_TENETS, PROTECTION_STEPS, VERIFICATION_STORY } from '../data/leadershipData';
 import { GlobalTradeMap } from '../components/GlobalTradeMap';
 
 interface HomePageProps {
@@ -142,13 +142,13 @@ export const HomePage: React.FC<HomePageProps> = ({
 
                 <div className="py-4 space-y-3">
                   <div className="text-xs text-slate-300 leading-relaxed">
-                    Connecting corporate exporters from <strong className="text-white">Asia, Europe, North America, South America, Middle East, and Oceania</strong> with verified commercial distribution nodes across West, Central, and Pan-Africa.
+                    Connecting corporate exporters from <strong className="text-white">Asia, Europe, North America, South America, Middle East, and Oceania</strong> with verified distributors in Nigeria, Ghana, Côte d’Ivoire, Togo and Benin.
                   </div>
 
                   <div className="grid grid-cols-2 gap-2 text-xs font-mono-telemetry pt-2">
                     <div className="p-2.5 rounded-lg bg-black/40 border border-slate-800">
                       <div className="text-[10px] text-slate-500">CORE CORRIDORS</div>
-                      <div className="text-amber-300 font-bold mt-0.5">Nigeria, Ghana, CI, Senegal, Togo, Benin</div>
+                      <div className="text-amber-300 font-bold mt-0.5">Nigeria, Ghana, CI, Togo, Benin</div>
                     </div>
                     <div className="p-2.5 rounded-lg bg-black/40 border border-slate-800">
                       <div className="text-[10px] text-slate-500">OPERATING MODEL</div>
@@ -158,8 +158,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                 </div>
 
                 <div className="pt-4 border-t border-slate-800 flex items-center justify-between text-xs">
-                  <span className="text-slate-400">Institutional Governance:</span>
-                  <span className="text-slate-200 font-medium font-mono-telemetry">FCPA / UK Bribery Act Compliant</span>
+                  <span className="text-slate-400">Our Rule:</span>
+                  <span className="text-slate-200 font-medium font-mono-telemetry">Every Distributor Visited in Person</span>
                 </div>
               </div>
             </div>
@@ -201,7 +201,7 @@ export const HomePage: React.FC<HomePageProps> = ({
               Global Trade Network: World-to-Africa Corridors
             </h2>
             <p className="text-xs sm:text-sm text-slate-400 leading-relaxed">
-              Africa is the world’s final great frontier consumer and industrial growth engine. We illustrate and manage direct commercial trade pipelines from every major manufacturing continent directly into West, Central, and Pan-African distribution arteries.
+              Africa is the world’s final great frontier consumer and industrial growth engine. The map shows the main trade routes we help manufacturers use to reach distributors in Nigeria, Ghana, Côte d’Ivoire, Togo and Benin.
             </p>
           </div>
 
@@ -233,7 +233,7 @@ export const HomePage: React.FC<HomePageProps> = ({
                 {[
                   {
                     title: 'Local In-Market Expertise',
-                    desc: 'On-the-ground executive directors in Lagos, Accra, Abidjan, and Dakar navigating language, culture, retail hierarchies, and trade nuances.'
+                    desc: 'Offices in Lagos and Lomé, with teams in Accra, Abidjan and Cotonou who know the local markets, the traders, and the tricks to watch for.'
                   },
                   {
                     title: 'Verified Distribution Networks',
@@ -366,7 +366,7 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* CORE 6 AFRICAN MARKETS RADAR & EXPANSION STATEMENT */}
+      {/* CORE 5 AFRICAN MARKETS */}
       <section className="py-20 px-6 lg:px-12 bg-[#04070D] border-y border-amber-500/15">
         <div className="max-w-7xl mx-auto space-y-10">
           <div className="text-center max-w-2xl mx-auto space-y-2">
@@ -374,14 +374,14 @@ export const HomePage: React.FC<HomePageProps> = ({
               COMMERCIAL JURISDICTIONS
             </div>
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white">
-              6 Active Core Markets in West Africa
+              5 Core Markets in West Africa
             </h2>
             <p className="text-xs text-slate-400">
-              Immediate in-market distributor coverage across Nigeria, Ghana, Togo, Benin, Côte d’Ivoire, and Senegal.
+              In-person distributor verification across Nigeria, Ghana, Togo, Benin and Côte d’Ivoire.
             </p>
           </div>
 
-          {/* 6 Country Dossier Cards */}
+          {/* 5 Country Dossier Cards */}
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {AFRICAN_MARKETS.filter(m => m.status === 'Active Core').map((market) => (
               <div
@@ -416,8 +416,8 @@ export const HomePage: React.FC<HomePageProps> = ({
                     <span className="font-semibold text-emerald-400">{market.gdp.split(' ')[0]} {market.gdp.split(' ')[1]}</span>
                   </div>
                   <div className="flex items-center justify-between">
-                    <span className="text-slate-500 font-mono-telemetry">Vetted Distributors:</span>
-                    <span className="font-semibold text-amber-300">{market.distributorNetworkCount.split(' ')[0]}</span>
+                    <span className="text-slate-500 font-mono-telemetry">Distributors:</span>
+                    <span className="font-semibold text-amber-300">{market.distributorNetworkCount}</span>
                   </div>
                   <div className="flex items-center justify-between">
                     <span className="text-slate-500 font-mono-telemetry">Key Ports:</span>
@@ -433,27 +433,6 @@ export const HomePage: React.FC<HomePageProps> = ({
             ))}
           </div>
 
-          {/* Pan-African Continuous Expansion Statement */}
-          <div className="p-6 rounded-2xl bg-gradient-to-r from-amber-500/10 via-[#0B1322] to-emerald-500/10 border border-amber-500/30 flex flex-col md:flex-row items-center justify-between gap-6">
-            <div className="space-y-1 text-left">
-              <div className="text-xs font-mono-telemetry uppercase text-amber-400 font-bold">
-                PAN-AFRICAN EXPANSION HORIZON
-              </div>
-              <h4 className="text-lg font-serif font-bold text-white">
-                Continuously Expanding Distribution Corridors Across Africa
-              </h4>
-              <p className="text-xs text-slate-300 max-w-2xl leading-relaxed">
-                Bridgeafriport is actively onboarding verified master distributors, corporate buyer networks, and regulatory desks across Kenya (East Africa), South Africa (SADC), Egypt (North Africa), and Rwanda to provide seamless 54-nation market connectivity under AfCFTA.
-              </p>
-            </div>
-
-            <button
-              onClick={() => onNavigate('markets')}
-              className="px-6 py-3 rounded-xl text-xs font-bold text-black bg-amber-400 hover:bg-amber-300 transition-colors shadow-md shadow-amber-950/50 cursor-pointer shrink-0"
-            >
-              Explore Full Continental Network
-            </button>
-          </div>
         </div>
       </section>
 
@@ -570,63 +549,41 @@ export const HomePage: React.FC<HomePageProps> = ({
         </div>
       </section>
 
-      {/* INSTITUTIONAL CASE STUDIES STRIP */}
+      {/* HOW WE PROTECT YOU */}
       <section className="py-20 px-6 lg:px-12 bg-[#04070D] border-t border-amber-500/15">
         <div className="max-w-7xl mx-auto space-y-10">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <div className="text-xs font-mono-telemetry uppercase tracking-widest text-amber-400">
-              PROVEN EXPANSION TRACK RECORD
+              DISTRIBUTOR VERIFICATION
             </div>
             <h2 className="text-3xl sm:text-4xl font-serif font-bold text-white">
-              Institutional Trade & Distribution Precedents
+              How We Protect You
             </h2>
             <p className="text-xs text-slate-400">
-              How global manufacturers scale across Africa with zero inventory speculation.
+              Before we introduce you to any distributor, we go and see for ourselves.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 lg:grid-cols-3 gap-6">
-            {CASE_STUDIES.map((study) => (
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            {PROTECTION_STEPS.map((item) => (
               <div
-                key={study.id}
-                className="p-6 rounded-2xl bg-gradient-to-b from-[#0A111F] to-[#060A12] border border-slate-800 hover:border-amber-500/40 transition-colors flex flex-col justify-between space-y-5"
+                key={item.step}
+                className="p-6 rounded-2xl bg-gradient-to-b from-[#0A111F] to-[#060A12] border border-slate-800 hover:border-amber-500/40 transition-colors space-y-3"
               >
-                <div className="space-y-3">
-                  <div className="flex items-center justify-between">
-                    <span className="text-xs font-mono-telemetry text-amber-400 uppercase font-semibold">
-                      {study.clientRegion} ➔ {study.market}
-                    </span>
-                    <span className="px-2 py-0.5 rounded text-[10px] bg-slate-800 text-slate-300 font-mono-telemetry">
-                      {study.sector}
-                    </span>
-                  </div>
-
-                  <h3 className="text-base font-serif font-bold text-white">
-                    {study.clientCountry} Manufacturer Expansion
-                  </h3>
-
-                  <div className="space-y-2 text-xs">
-                    <div className="p-2.5 rounded-lg bg-black/40 border border-slate-800 text-slate-400">
-                      <strong className="text-slate-300">Challenge:</strong> {study.challenge}
-                    </div>
-                    <div className="p-2.5 rounded-lg bg-slate-900/60 border border-slate-800 text-slate-300">
-                      <strong className="text-amber-300">Bridgeafriport Execution:</strong> {study.solution}
-                    </div>
-                  </div>
-                </div>
-
-                <div className="pt-4 border-t border-slate-800">
-                  <div className="grid grid-cols-3 gap-2 text-center font-mono-telemetry">
-                    {study.metrics.map((m, idx) => (
-                      <div key={idx} className="p-2 rounded-lg bg-black/50 border border-slate-800">
-                        <div className="text-xs font-bold text-amber-300">{m.value}</div>
-                        <div className="text-[9px] text-slate-500 uppercase mt-0.5">{m.label}</div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
+                <div className="text-xs font-mono-telemetry text-amber-400 font-semibold">STEP {item.step}</div>
+                <h3 className="text-base font-serif font-bold text-white">{item.title}</h3>
+                <p className="text-xs text-slate-300 leading-relaxed">{item.description}</p>
               </div>
             ))}
+          </div>
+
+          <div className="p-6 rounded-2xl bg-gradient-to-r from-amber-500/10 via-[#0B1322] to-emerald-500/10 border border-amber-500/30 space-y-2">
+            <div className="text-xs font-mono-telemetry uppercase text-amber-400 font-bold">
+              WHY VERIFICATION MATTERS
+            </div>
+            <p className="text-sm text-slate-200 leading-relaxed max-w-4xl">
+              {VERIFICATION_STORY}
+            </p>
           </div>
         </div>
       </section>
@@ -644,7 +601,7 @@ export const HomePage: React.FC<HomePageProps> = ({
           </h2>
 
           <p className="text-sm sm:text-base text-slate-300 font-light max-w-2xl mx-auto leading-relaxed">
-            Schedule a private scoping consultation with our senior regional directors in Lagos, Accra, Abidjan, London, or Dubai. We evaluate market feasibility, distributor appetite, and regulatory pathways with total institutional confidentiality.
+            Book a free 30-minute call with our team. We evaluate market feasibility, distributor appetite, and regulatory pathways with total institutional confidentiality.
           </p>
 
           <div className="flex flex-wrap items-center justify-center gap-4 pt-4">

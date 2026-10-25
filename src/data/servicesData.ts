@@ -14,7 +14,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Counterfeit & IP Vulnerability Assessment'
     ],
     timeline: '3 to 5 Weeks',
-    kpis: ['98% Price Acceptance Accuracy', 'Over 45 Channel Buyer Interviews', 'Definitive Go/No-Go Recommendation'],
+    kpis: ['Field-Tested Local Price Ranges', 'Face-to-Face Distributor & Buyer Interviews', 'Clear Go/No-Go Recommendation'],
     targetAudience: 'Global manufacturers, brand owners, and investment groups preparing African expansion.',
     iconName: 'SearchCheck'
   },
@@ -31,7 +31,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Local Entity vs. Agency Model Advisory'
     ],
     timeline: '4 to 6 Weeks',
-    kpis: ['Zero Initial Inventory Capital Risk', 'Optimized Landed Margin Target', 'Accelerated 90-Day Time-to-Market'],
+    kpis: ['Zero Initial Inventory Capital Risk', 'Realistic Landed Margin Target', 'Clear Step-by-Step Entry Plan'],
     targetAudience: 'Exporters and corporate enterprises requiring a structured African growth roadmap.',
     iconName: 'Compass'
   },
@@ -48,7 +48,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Distributor Sell-Through Digital Acceleration Kits'
     ],
     timeline: 'Continuous Campaign Cycles',
-    kpis: ['3.4x Average In-Market Brand Search Lift', 'High B2B Lead Conversion Rates', 'Measurable Retail Pull-Through Demand'],
+    kpis: ['Local Brand Visibility', 'Qualified Buyer Introductions', 'Campaign Results Reported to You'],
     targetAudience: 'Consumer brands, electronics, cosmetics, and packaged goods manufacturers.',
     iconName: 'Share2'
   },
@@ -57,7 +57,7 @@ export const SERVICES_LIST: ServiceItem[] = [
     title: 'Customer Acquisition & Commercial Pipeline',
     tagline: 'Direct institutional, wholesale, and corporate buyer pipeline development.',
     shortDescription: 'Securing high-value commercial purchase orders, enterprise supply contracts, and retail shelf placement through on-the-ground relationship capital.',
-    fullDescription: 'We deploy experienced in-market commercial directors who maintain established relationships with major retail consortiums, supermarket chains, industrial conglomerates, and government procurement desks across Lagos, Accra, Abidjan, Dakar, and beyond.',
+    fullDescription: 'We deploy experienced in-market commercial directors who maintain established relationships with major retail consortiums, supermarket chains, industrial conglomerates, and government procurement desks across Lagos, Lomé, Accra, Abidjan and Cotonou.',
     deliverables: [
       'Direct B2B Procurement Deal Meetings with Verified Buyers',
       'Commercial Tender Participation & Proposal Structuring',
@@ -65,7 +65,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Institutional Sales Pipeline CRM Tracking'
     ],
     timeline: 'Ongoing / Milestone Driven',
-    kpis: ['Pre-Qualified Corporate Buyer Meetings', 'Average $500k+ Commercial Pipeline in 180 Days', 'Verified Purchase Intent'],
+    kpis: ['Pre-Qualified Corporate Buyer Meetings', 'Introductions to Verified Distributors Within 8–10 Weeks', 'Verified Purchase Intent'],
     targetAudience: 'B2B equipment manufacturers, industrial suppliers, enterprise tech, and bulk commodity exporters.',
     iconName: 'Target'
   },
@@ -82,7 +82,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Structured Commercial Pitch & Partnership Roadshows'
     ],
     timeline: '4 to 8 Weeks',
-    kpis: ['100% Vetted Solvency & Physical Fleet Audits', 'Secured Minimum Purchase Guarantees', 'Exclusive/Non-Exclusive Territory Alignment'],
+    kpis: ['Every Distributor’s Office, Warehouse and Ownership Checked in Person', 'Minimum Purchase Terms Negotiated', 'Exclusive/Non-Exclusive Territory Alignment'],
     targetAudience: 'International manufacturers seeking reliable, high-volume channel partners.',
     iconName: 'Network'
   },
@@ -99,7 +99,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'High-Stakes In-Person Deal Negotiations'
     ],
     timeline: 'Per Deal Lifecycle',
-    kpis: ['Zero Default Rate on Structured Deals', 'Full Compliance with Central Bank FX Rules', 'Clear Milestone Payment Governance'],
+    kpis: ['Safe Payment Terms Recommended', 'Central Bank FX Rules Respected', 'Clear Milestone Payment Governance'],
     targetAudience: 'Corporate executives and trade directors seeking high-value deal protection.',
     iconName: 'Scale'
   },
@@ -107,16 +107,16 @@ export const SERVICES_LIST: ServiceItem[] = [
     number: '07',
     title: 'Regulatory & Certification Guidance',
     tagline: 'Seamless navigation of national standards, food/drug agencies, and import licenses.',
-    shortDescription: 'Accelerating certifications with NAFDAC, FDA Ghana, SONCAP, CODINORM, and relevant agencies to ensure 100% compliant cross-border market entry.',
-    fullDescription: 'Regulatory compliance delays can stall market entry by 12 to 18 months if mishandled. Our regulatory team interfaces directly with national authorities to expedite laboratory testing, dossier submissions, trademark registrations, and import clearance certifications.',
+    shortDescription: 'We introduce you to licensed local agents for product registration (NAFDAC, FDA Ghana, SONCAP and others) and guide you through the process.',
+    fullDescription: 'Regulatory compliance delays can stall market entry by 12 to 18 months if mishandled. We introduce you to licensed local agents who handle laboratory testing, dossier submissions, trademark registrations and import clearance, and we guide you through each step.',
     deliverables: [
-      'Product Registration & Regulatory Dossier Filing',
-      'NAFDAC, FDA Ghana, SONCAP, and UEMOA Standards Approvals',
+      'Introductions to Licensed Registration Agents',
+      'Guidance on NAFDAC, FDA Ghana, SONCAP and UEMOA Requirements',
       'Trademark & Intellectual Property In-Country Filings',
       'Customs Tariff Classification (HS Code) Optimization'
     ],
     timeline: '6 to 16 Weeks (Agency Dependent)',
-    kpis: ['Accelerated Approval Timelines (Up to 40% Faster)', '100% Compliance Clearance', 'Zero Port Detention Penalties'],
+    kpis: ['Introductions to Licensed Local Registration Agents', 'Clear Registration Roadmap', 'Guidance Through Each Agency Step'],
     targetAudience: 'Pharmaceutical, medical, cosmetics, food/beverage, and electrical device exporters.',
     iconName: 'FileCheck'
   },
@@ -133,16 +133,16 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Quarterly In-Market Growth Reviews & Strategy Realignment'
     ],
     timeline: 'Annual Retainer + Performance Commission',
-    kpis: ['Consistent Month-over-Month Revenue Growth', 'Rapid Issue Resolution (<24hr In-Market Response)', 'Substantial Brand Market Share Expansion'],
+    kpis: ['Monthly Sales Reporting', 'Fast In-Market Issue Resolution', 'Distributor Performance Monitoring'],
     targetAudience: 'Brands seeking long-term African market dominance without establishing costly foreign subsidiaries.',
     iconName: 'Briefcase'
   },
   {
     number: '09',
     title: 'Regional Growth & Expansion Planning',
-    tagline: 'Cross-border corridor scaling from single-country success to multi-market dominance.',
-    shortDescription: 'Expanding proven market success from Nigeria or Ghana across the broader ECOWAS, UEMOA, CEMAC, and AfCFTA economic trade corridors.',
-    fullDescription: 'Once product-market fit is achieved in anchor markets like Nigeria or Côte d’Ivoire, we architect seamless cross-border regional expansion into neighboring economies like Senegal, Togo, Benin, Ghana, Kenya, and beyond, taking advantage of free trade protocols.',
+    tagline: 'Scaling from one country to the others we cover, once the first is working.',
+    shortDescription: 'Expanding from your first country to Nigeria, Ghana, Côte d’Ivoire, Togo or Benin, using ECOWAS and AfCFTA trade rules.',
+    fullDescription: 'Once product-market fit is achieved in anchor markets like Nigeria or Côte d’Ivoire, we architect seamless cross-border regional expansion into neighbouring countries we cover — Togo, Benin, Ghana and Côte d’Ivoire — taking advantage of free trade protocols.',
     deliverables: [
       'Regional Hub & Spoke Distribution Matrix',
       'AfCFTA Preferential Tariff Utilization Playbook',
@@ -150,7 +150,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Harmonized Regional Pricing & Packaging Strategies'
     ],
     timeline: '3 to 6 Months',
-    kpis: ['Replication of Market Success in 2+ Additional Nations', 'Duty Reduction via Regional Free Trade Treaties', 'Economies of Scale in Regional Marketing'],
+    kpis: ['Expand to a Second Country Once the First Is Working', 'Use of Regional Free Trade Treaties', 'Economies of Scale in Regional Marketing'],
     targetAudience: 'Established brands ready to dominate regional trade blocs.',
     iconName: 'TrendingUp'
   },
@@ -167,7 +167,7 @@ export const SERVICES_LIST: ServiceItem[] = [
       'Strategic Board-Level Advisory on African Mergers & Alliances'
     ],
     timeline: '6 to 12 Months',
-    kpis: ['Secured Special Economic Zone (SEZ) Tax Concessions', 'Structured Long-Term Win-Win Equity Partnerships', 'Sovereign-Grade Institutional Protection'],
+    kpis: ['Free Zone Incentives Explored', 'Long-Term Win-Win Partnerships', 'Documented Partner Due Diligence'],
     targetAudience: 'Industrial manufacturers, conglomerates, and multinational investment groups.',
     iconName: 'ShieldCheck'
   }

@@ -48,7 +48,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAssessment }) 
               Connecting Global Businesses to African Markets.
             </h3>
             <p className="text-xs text-slate-400 mt-1 max-w-2xl">
-              Local expertise. Verified networks. Performance-driven growth across Africa. Zero inventory risk.
+              Local expertise. Verified networks. Performance-driven growth in West Africa. Zero inventory risk.
             </p>
           </div>
 
@@ -94,38 +94,34 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAssessment }) 
             </div>
 
             <p className="text-xs text-slate-400 leading-relaxed max-w-md">
-              Bridgeafriport is a global market entry, business development, distribution sourcing, and commission-based sales agency helping manufacturers, exporters, brands, and investors enter, test, promote, and scale their commercial footprint across Africa.
+              Bridgeafriport is a global market entry, business development, distribution sourcing, and commission-based sales agency helping manufacturers, exporters, brands, and investors enter Nigeria, Ghana, Côte d’Ivoire, Togo and Benin.
             </p>
 
             {/* In-Market Operational Hubs */}
             <div className="pt-2">
               <div className="text-[10px] font-mono-telemetry uppercase tracking-wider text-amber-400 mb-2">
-                ACTIVE OPERATIONAL HUBS & LIAISON DESKS
+                OFFICES & FIELD TEAMS
               </div>
               <div className="grid grid-cols-2 gap-2 text-xs text-slate-300 font-mono-telemetry">
                 <div className="flex items-center space-x-1.5">
                   <MapPin className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Lagos (West Africa HQ)</span>
+                  <span>Lomé (Head Office)</span>
                 </div>
                 <div className="flex items-center space-x-1.5">
                   <MapPin className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Accra (Regional Office)</span>
+                  <span>Lagos (Office)</span>
                 </div>
                 <div className="flex items-center space-x-1.5">
                   <MapPin className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Abidjan (Francophone Hub)</span>
+                  <span>Accra (Field Team)</span>
                 </div>
                 <div className="flex items-center space-x-1.5">
                   <MapPin className="w-3.5 h-3.5 text-amber-400" />
-                  <span>Dakar (Atlantic Gateway)</span>
+                  <span>Abidjan (Field Team)</span>
                 </div>
                 <div className="flex items-center space-x-1.5">
-                  <Globe2 className="w-3.5 h-3.5 text-slate-400" />
-                  <span>London (European Liaison)</span>
-                </div>
-                <div className="flex items-center space-x-1.5">
-                  <Globe2 className="w-3.5 h-3.5 text-slate-400" />
-                  <span>Dubai (Middle East Liaison)</span>
+                  <MapPin className="w-3.5 h-3.5 text-amber-400" />
+                  <span>Cotonou (Field Team)</span>
                 </div>
               </div>
             </div>
@@ -240,7 +236,7 @@ export const Footer: React.FC<FooterProps> = ({ onNavigate, onOpenAssessment }) 
           </div>
 
           <div className="text-slate-500 text-[11px]">
-            ISO 9001 / FCPA & UK Bribery Act Compliant Practice Standards
+            No bribes. No shortcuts. Every introduction documented.
           </div>
         </div>
 

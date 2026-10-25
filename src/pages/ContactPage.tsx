@@ -97,7 +97,7 @@ export const ContactPage: React.FC<ContactPageProps> = ({
         </h1>
 
         <p className="text-base lg:text-lg text-slate-300 font-light leading-relaxed max-w-3xl">
-          Engage directly with our Senior Regional Managing Directors in Lagos, Accra, Abidjan, London, or Dubai to evaluate market entry feasibility, distributor demand, and regulatory timelines.
+          Book a free 30-minute call with our team to discuss your product, your target country, and the distributors you need.
         </p>
       </section>
 
@@ -357,40 +357,34 @@ export const ContactPage: React.FC<ContactPageProps> = ({
             <div className="space-y-3">
               {[
                 {
-                  city: 'Lagos, Nigeria (HQ & West Africa Hub)',
-                  address: 'Victoria Island & Lekki Free Zone Commercial Corridors',
-                  desk: 'West Africa Managing Directorship',
-                  time: 'GMT+1 (West Africa Time)'
-                },
-                {
-                  city: 'Accra, Ghana (Regional Office)',
-                  address: 'Airport Residential Area & Tema Port Liaison Office',
-                  desk: 'AfCFTA & Anglophone Trade Desk',
-                  time: 'GMT+0 (Greenwich Mean Time)'
-                },
-                {
-                  city: 'Abidjan, Côte d’Ivoire (Francophone Hub)',
-                  address: 'Le Plateau Financial Center & Autonomous Port Office',
-                  desk: 'UEMOA Regional Coordination Desk',
-                  time: 'GMT+0 (Universal Time)'
-                },
-                {
-                  city: 'Dakar, Senegal (Atlantic Gateway)',
-                  address: 'Diamniadio Industrial Park & Port Complex',
-                  desk: 'Atlantic Maritime Trade Desk',
+                  city: 'Lomé, Togo (Head Office)',
+                  address: 'Opposite Total Gas Station, Monument Park, Baguida',
+                  desk: 'Head Office',
                   time: 'GMT+0'
                 },
                 {
-                  city: 'London, United Kingdom (European Liaison)',
-                  address: 'City of London Financial & Institutional Partner Liaison',
-                  desk: 'European Corporate Relations',
-                  time: 'GMT+0 / BST'
+                  city: 'Lagos, Nigeria (Office)',
+                  address: '25 Delta Plaza, Trade Fair',
+                  desk: 'Nigeria Office',
+                  time: 'GMT+1 (West Africa Time)'
                 },
                 {
-                  city: 'Dubai, UAE (Middle East & Asia Liaison)',
-                  address: 'Dubai International Financial Centre (DIFC)',
-                  desk: 'Gulf & Asian Commercial Alliances',
-                  time: 'GMT+4 (Gulf Standard Time)'
+                  city: 'Accra, Ghana (Field Team)',
+                  address: 'Old Kinbu Garden, Makola',
+                  desk: 'Ghana Field Team',
+                  time: 'GMT+0'
+                },
+                {
+                  city: 'Abidjan, Côte d’Ivoire (Field Team)',
+                  address: 'Adiopodoumé',
+                  desk: 'Côte d’Ivoire Field Team',
+                  time: 'GMT+0'
+                },
+                {
+                  city: 'Cotonou, Benin (Field Team)',
+                  address: 'Dantokpa Market',
+                  desk: 'Benin Field Team',
+                  time: 'GMT+1 (West Africa Time)'
                 }
               ].map((office, idx) => (
                 <div key={idx} className="p-3 rounded-xl bg-black/40 border border-slate-800 space-y-1 text-xs">
@@ -416,15 +410,15 @@ export const ContactPage: React.FC<ContactPageProps> = ({
                 <Mail className="w-4 h-4 text-amber-400 shrink-0" />
                 <div>
                   <div className="text-[10px] text-slate-500 font-mono-telemetry">EXECUTIVE DISPATCH</div>
-                  <div className="font-semibold text-white font-mono-telemetry">advisory@bridgeafriport.com</div>
+                  <div className="font-semibold text-white font-mono-telemetry">office@bridgeafriport.com</div>
                 </div>
               </div>
 
               <div className="flex items-center space-x-3 p-3 rounded-lg bg-slate-900/80 border border-slate-800">
-                <Globe2 className="w-4 h-4 text-emerald-400 shrink-0" />
+                <Phone className="w-4 h-4 text-emerald-400 shrink-0" />
                 <div>
-                  <div className="text-[10px] text-slate-500 font-mono-telemetry">INSTITUTIONAL PORTAL</div>
-                  <div className="font-semibold text-white font-mono-telemetry">www.bridgeafriport.com</div>
+                  <div className="text-[10px] text-slate-500 font-mono-telemetry">PHONE / WHATSAPP</div>
+                  <div className="font-semibold text-white font-mono-telemetry">+228 79 59 80 77</div>
                 </div>
               </div>
             </div>

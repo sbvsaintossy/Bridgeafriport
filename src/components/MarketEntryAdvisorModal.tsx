@@ -326,8 +326,8 @@ export const MarketEntryAdvisorModal: React.FC<MarketEntryAdvisorModalProps> = (
                       <div className="font-semibold text-white mt-1">{getEstimatedTimeline()}</div>
                     </div>
                     <div className="p-3 rounded-xl bg-slate-900/80 border border-slate-800">
-                      <div className="text-[10px] text-slate-500 font-mono-telemetry uppercase">VETTED CHANNELS</div>
-                      <div className="font-semibold text-amber-300 mt-1">850+ Pre-Screened Wholesalers</div>
+                      <div className="text-[10px] text-slate-500 font-mono-telemetry uppercase">DISTRIBUTOR CHECKS</div>
+                      <div className="font-semibold text-amber-300 mt-1">In-Person Distributor Verification</div>
                     </div>
                     <div className="p-3 rounded-xl bg-slate-900/80 border border-slate-800">
                       <div className="text-[10px] text-slate-500 font-mono-telemetry uppercase">OPERATING MODEL</div>

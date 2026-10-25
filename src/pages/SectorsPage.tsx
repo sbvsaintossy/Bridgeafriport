@@ -53,7 +53,7 @@ export const SectorsPage: React.FC<SectorsPageProps> = ({
         </h1>
 
         <p className="text-base lg:text-lg text-slate-300 font-light leading-relaxed max-w-3xl">
-          We maintain audited distributor registries, specialized cold-chain infrastructure, and regulatory compliance pathways across Africa’s fastest expanding product verticals.
+          We verify distributors in person and guide you through local regulations across West Africa’s fastest expanding product verticals.
         </p>
       </section>
 

@@ -47,7 +47,7 @@ export const GlobalMarketsPage: React.FC<GlobalMarketsPageProps> = ({
         </h1>
 
         <p className="text-base lg:text-lg text-slate-300 font-light leading-relaxed max-w-3xl">
-          We bridge corporate exporters from Asia, Europe, the Americas, Middle East, and Oceania with high-velocity distribution arteries across West, Central, and Pan-Africa.
+          We bridge corporate exporters from Asia, Europe, the Americas, Middle East, and Oceania with verified distributors in Nigeria, Ghana, Côte d’Ivoire, Togo and Benin.
         </p>
       </section>
 
@@ -103,9 +103,6 @@ export const GlobalMarketsPage: React.FC<GlobalMarketsPageProps> = ({
               <h3 className="text-2xl font-serif font-bold text-white">
                 {activeOrigin.name} ➔ African Trade Corridors
               </h3>
-              <span className="px-2.5 py-0.5 rounded-full text-xs font-mono-telemetry bg-amber-500/20 text-amber-300 border border-amber-500/30">
-                {activeOrigin.sampleDealVolume}
-              </span>
             </div>
 
             <p className="text-xs sm:text-sm text-slate-300 leading-relaxed">
@@ -152,7 +149,7 @@ export const GlobalMarketsPage: React.FC<GlobalMarketsPageProps> = ({
                       <span>{m.flag}</span>
                       <span className="font-semibold text-white">{m.name}</span>
                     </div>
-                    <span className="text-amber-300 font-mono-telemetry">{m.distributorNetworkCount.split(' ')[0]} Wholesalers</span>
+                    <span className="text-amber-300 font-mono-telemetry">Distributors verified on request</span>
                   </div>
                 ))}
               </div>
@@ -180,7 +177,7 @@ export const GlobalMarketsPage: React.FC<GlobalMarketsPageProps> = ({
               Strategic Deep-Water Port Infrastructure
             </h2>
             <p className="text-xs text-slate-400">
-              Clearance intelligence and expedited customs processing across West Africa’s primary ocean terminals.
+              The main ocean terminals serving our five countries.
             </p>
           </div>
 
@@ -203,12 +200,6 @@ export const GlobalMarketsPage: React.FC<GlobalMarketsPageProps> = ({
                 country: 'Ghana (Tema / Accra)',
                 specs: 'Meridian Port Services (MPS) Terminal 3, ultra-modern automated container handling.',
                 capacity: '2.0M TEU Annual Capacity'
-              },
-              {
-                port: 'Autonomous Port of Dakar (PAD)',
-                country: 'Senegal (Dakar)',
-                specs: 'Atlantic deep-water nexus with direct sea-rail connections to Bamako corridor.',
-                capacity: '900k TEU Annual Capacity'
               },
               {
                 port: 'Autonomous Port of Lomé',

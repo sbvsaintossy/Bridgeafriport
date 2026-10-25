@@ -433,7 +433,6 @@ export const GlobalTradeMap: React.FC<GlobalTradeMapProps> = ({
               Sector: <span className="text-amber-200 font-medium">{activeConnection.sector}</span>
             </div>
             <div className="flex items-center justify-between mt-2 pt-2 border-t border-slate-800 text-[10px] text-slate-400">
-              <span>Pipeline Volume: <strong className="text-emerald-400">{activeConnection.volume}</strong></span>
               <span className="text-amber-400 font-mono-telemetry">{activeConnection.status}</span>
             </div>
           </div>
@@ -443,11 +442,7 @@ export const GlobalTradeMap: React.FC<GlobalTradeMapProps> = ({
         <div className="absolute bottom-3 left-4 z-20 flex flex-wrap items-center gap-4 bg-[#05080E]/90 px-3.5 py-2 rounded-xl border border-slate-800 text-[11px] text-slate-300 font-mono-telemetry backdrop-blur-md">
           <div className="flex items-center space-x-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-[#D4AF37] shadow-[0_0_8px_#D4AF37]" />
-            <span>Active Core African Hubs (6)</span>
-          </div>
-          <div className="flex items-center space-x-1.5">
-            <span className="w-2.5 h-2.5 rounded-full bg-[#10B981]" />
-            <span>Pan-African Expansion Nodes</span>
+            <span>Active Core African Hubs (5)</span>
           </div>
           <div className="flex items-center space-x-1.5">
             <span className="w-2.5 h-2.5 rounded-full bg-slate-400" />
@@ -511,8 +506,8 @@ export const GlobalTradeMap: React.FC<GlobalTradeMapProps> = ({
                   <div className="text-sm font-bold text-white mt-0.5">{selectedHub.population}</div>
                 </div>
                 <div className="p-2.5 rounded-lg bg-black/40 border border-slate-800">
-                  <div className="text-[10px] text-slate-500 font-mono-telemetry uppercase">PARTNER NETWORK</div>
-                  <div className="text-sm font-bold text-amber-300 mt-0.5">{selectedHub.distributorNetworkCount.split(' ')[0]}</div>
+                  <div className="text-[10px] text-slate-500 font-mono-telemetry uppercase">DISTRIBUTORS</div>
+                  <div className="text-sm font-bold text-amber-300 mt-0.5">{selectedHub.distributorNetworkCount}</div>
                 </div>
               </div>
 

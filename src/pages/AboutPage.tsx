@@ -58,13 +58,13 @@ export const AboutPage: React.FC<AboutPageProps> = ({
 
             <div className="space-y-4 text-xs sm:text-sm text-slate-300 leading-relaxed">
               <p>
-                Africa is experiencing the fastest urban and demographic growth on earth, with over 1.4 billion consumers and an industrial modernization wave accelerating under the African Continental Free Trade Area (AfCFTA). Yet for foreign manufacturers in Asia, Europe, the Americas, and the Middle East, entering African markets has often meant navigating informal brokers, fragmented wholesale channels, complex regulatory authorities, and foreign exchange volatility.
+                Africa is experiencing the fastest urban and demographic growth on earth, with over 1.5 billion people and an industrial modernization wave accelerating under the African Continental Free Trade Area (AfCFTA). Yet for foreign manufacturers in Asia, Europe, the Americas, and the Middle East, entering African markets has often meant navigating informal brokers, fragmented wholesale channels, complex regulatory authorities, and foreign exchange volatility.
               </p>
               <p>
                 Bridgeafriport was engineered to be the definitive institutional bridge. We are not a passive directory or an unverified broker; we operate as an active, in-market commercial extension for global brands.
               </p>
               <p>
-                By combining verified local distributor syndicates, deep regulatory expertise (NAFDAC, FDA Ghana, SONCAP, UEMOA), and dedicated in-country sales representation, we enable international businesses to enter, test, promote, and scale with institutional certainty and zero inventory holding risk.
+                By combining in-person distributor verification, practical knowledge of local regulators (we introduce you to licensed agents for product registration), and dedicated in-country sales representation, we enable international businesses to enter, test, promote, and scale with institutional certainty and zero inventory holding risk.
               </p>
             </div>
 
@@ -139,7 +139,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
         </div>
       </section>
 
-      {/* THE 6 COVERED COUNTRIES & PAN-AFRICAN ROADMAP */}
+      {/* THE 5 COVERED COUNTRIES */}
       <section className="mt-20 px-6 lg:px-12 max-w-7xl mx-auto space-y-10">
         <div className="flex flex-col md:flex-row md:items-end justify-between gap-6">
           <div>
@@ -147,15 +147,15 @@ export const AboutPage: React.FC<AboutPageProps> = ({
               GEOGRAPHIC SCOPE
             </div>
             <h2 className="text-3xl font-serif font-bold text-white">
-              6 Active Core Countries in West Africa
+              5 Core Countries in West Africa
             </h2>
             <p className="text-xs text-slate-400 mt-1">
-              Deep, verified commercial distribution presence across West Africa’s most strategic economic hubs.
+              Nigeria, Ghana, Côte d’Ivoire, Togo and Benin — covered in person by our own team.
             </p>
           </div>
 
           <div className="text-xs text-slate-400 font-mono-telemetry bg-slate-900 px-3 py-1.5 rounded-lg border border-slate-800 self-start md:self-auto">
-            ALL CORRIDORS FULLY COMPLIANT WITH ECOWAS & AfCFTA
+            ECOWAS MEMBER STATES
           </div>
         </div>
 
@@ -206,18 +206,6 @@ export const AboutPage: React.FC<AboutPageProps> = ({
           ))}
         </div>
 
-        {/* Pan-African Expanding Roadmap Statement */}
-        <div className="p-6 rounded-2xl bg-[#090F1C] border border-amber-500/30 space-y-3">
-          <div className="text-xs font-mono-telemetry uppercase text-amber-400 font-bold">
-            CONTINUOUS PAN-AFRICAN EXPANSION
-          </div>
-          <h3 className="text-lg font-serif font-bold text-white">
-            Expansion Beyond West Africa
-          </h3>
-          <p className="text-xs text-slate-300 leading-relaxed">
-            Bridgeafriport is continuously expanding its verified distribution pipelines into East Africa (Kenya, Tanzania, Rwanda), Southern Africa (South Africa, Zambia), and North Africa (Egypt, Morocco). Our institutional goal is complete coverage across all 54 African Union member states under the African Continental Free Trade Area (AfCFTA) framework.
-          </p>
-        </div>
       </section>
 
       {/* ADVISORY LEADERSHIP & IN-MARKET DIRECTORS */}
@@ -225,24 +213,24 @@ export const AboutPage: React.FC<AboutPageProps> = ({
         <div className="max-w-7xl mx-auto space-y-10">
           <div className="text-center max-w-2xl mx-auto space-y-2">
             <div className="text-xs font-mono-telemetry uppercase tracking-widest text-amber-400">
-              IN-MARKET EXECUTIVE STEWARDSHIP
+              OUR PEOPLE
             </div>
             <h2 className="text-3xl font-serif font-bold text-white">
-              Senior Leadership & Advisory Council
+              Our Team
             </h2>
             <p className="text-xs text-slate-400">
-              Decades of experience in cross-border trade finance, regulatory compliance, and commercial distributor networks.
+              The people who visit, check, and verify every distributor before we introduce you.
             </p>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
             {ADVISORY_LEADERSHIP.map((leader, idx) => (
               <div
                 key={idx}
                 className="p-6 rounded-2xl bg-gradient-to-b from-[#0A111F] to-[#060911] border border-slate-800 space-y-4"
               >
                 <div className="w-12 h-12 rounded-xl bg-amber-500/10 border border-amber-500/30 flex items-center justify-center text-amber-400 font-bold font-serif text-lg">
-                  {leader.name.split(' ')[1] ? leader.name.split(' ')[1][0] : 'B'}
+                  {leader.name[0]}
                 </div>
 
                 <div>
@@ -279,7 +267,7 @@ export const AboutPage: React.FC<AboutPageProps> = ({
         <div className="p-8 lg:p-12 rounded-2xl bg-gradient-to-r from-[#0C1322] via-[#080D18] to-[#05080E] border border-amber-500/30 flex flex-col lg:flex-row items-center justify-between gap-8">
           <div className="space-y-2">
             <h3 className="text-2xl font-serif font-bold text-white">
-              Connect With Our Regional Managing Directors
+              Talk to Our Team
             </h3>
             <p className="text-xs sm:text-sm text-slate-300 max-w-xl">
               Discuss your expansion goals, target African countries, and distributor requirements under strict corporate non-disclosure agreements.

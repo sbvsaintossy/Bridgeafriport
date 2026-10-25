@@ -6,7 +6,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
     title: 'Consumer Goods & FMCG',
     subtitle: 'High-Velocity Packaged Foods, Personal Care, and Beverages',
     description: 'Rapidly growing middle-class urban populations across Lagos, Accra, and Abidjan are driving exponential demand for quality packaged foods, household hygiene products, and personal cosmetics.',
-    growthRate: '+8.4% Annual Market CAGR',
+    growthRate: 'Priority Sector',
     highDemandProducts: [
       'Fortified Dairy & Infant Nutrition',
       'Personal Hygiene & Premium Skincare',
@@ -14,7 +14,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
       'Non-Alcoholic Functional Beverages',
       'Household Cleaning & Laundry Detergents'
     ],
-    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire", 'Senegal', 'Kenya'],
+    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire"],
     keyRegulatoryChecklist: ['NAFDAC Food Certification', 'FDA Ghana Import Registration', 'UEMOA Free Circulation Permit', 'Barcoding & French/English Labeling']
   },
   {
@@ -22,7 +22,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
     title: 'Industrial Equipment & Heavy Machinery',
     subtitle: 'Capital Goods, Automation, Agricultural & Construction Tools',
     description: 'National industrialization agendas and infrastructure projects require dependable international machinery, spare parts, processing equipment, and electrical hardware.',
-    growthRate: '+11.2% Annual Market CAGR',
+    growthRate: 'Priority Sector',
     highDemandProducts: [
       'Agro-Processing Mills & Packaging Machines',
       'Diesel & Hybrid Heavy Generators',
@@ -38,7 +38,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
     title: 'Healthcare & Pharmaceuticals',
     subtitle: 'Essential Therapeutics, Diagnostics, and Hospital Medical Devices',
     description: 'Sub-Saharan Africa accounts for over 25% of global disease burden but produces under 3% of medical supplies locally. We bridge licensed global pharmaceutical manufacturers with authorized hospital suppliers and pharmacy chains.',
-    growthRate: '+9.8% Annual Market CAGR',
+    growthRate: 'Priority Sector',
     highDemandProducts: [
       'Cardiovascular & Metabolic Prescription Therapeutics',
       'Point-of-Care Diagnostic Test Kits & Ultrasound Units',
@@ -46,7 +46,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
       'Nutraceuticals, Vitamins & Specialty Supplements',
       'Cold-Chain Temperature Sensitive Biologics'
     ],
-    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire", 'Senegal'],
+    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire"],
     keyRegulatoryChecklist: ['NAFDAC Pharma Registration Dossier (CTD format)', 'FDA Ghana Drug Master File Submission', 'AIRP Registration (Ivory Coast)', 'WHO Good Distribution Practices (GDP) Audit']
   },
   {
@@ -54,7 +54,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
     title: 'Solar & Renewable Energy',
     subtitle: 'Commercial & Industrial Solar, Off-Grid Systems, Energy Storage',
     description: 'Bridging commercial energy deficits with distributed rooftop solar, lithium storage systems, and micro-grid solutions for factories, farms, and residential estates.',
-    growthRate: '+16.5% Annual Market CAGR',
+    growthRate: 'Priority Sector',
     highDemandProducts: [
       'Tier-1 Monocrystalline Solar PV Modules',
       'Hybrid Inverters (5kW to 500kW Commercial Units)',
@@ -62,7 +62,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
       'Solar-Powered Agricultural Water Pumps',
       'Smart Pre-Paid Metering Systems & Energy Management'
     ],
-    targetAfricanMarkets: ['Nigeria', 'Ghana', 'Senegal', 'Togo', 'Benin'],
+    targetAfricanMarkets: ['Nigeria', 'Ghana', 'Togo', 'Benin'],
     keyRegulatoryChecklist: ['SONCAP Electrical Safety Certification', 'NEMSA Grid Connection Standards (Nigeria)', 'Energy Commission Import Licenses (Ghana)', 'AfCFTA Clean Energy Tariff Exemptions']
   },
   {
@@ -70,7 +70,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
     title: 'Consumer Electronics & Computing',
     subtitle: 'Mobile Devices, Smart Home Systems, Accessories, and IT Hardware',
     description: 'Africa’s digital revolution is fueling insatiable appetite for durable, energy-efficient smartphones, laptop computers, smart home accessories, and audio hardware.',
-    growthRate: '+12.7% Annual Market CAGR',
+    growthRate: 'Priority Sector',
     highDemandProducts: [
       'High-Durability Smartphones & Tablets',
       'Heavy-Duty Power Banks & Surge Protectors',
@@ -78,7 +78,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
       'Commercial POS Terminals & Smart Retail Displays',
       'Refurbished & New Enterprise Laptops'
     ],
-    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire", 'Senegal', 'Benin'],
+    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire", 'Benin'],
     keyRegulatoryChecklist: ['NCC Type Approval (Nigeria Communications Commission)', 'NCA Ghana Certification', 'ARTCI Type Approval (Ivory Coast)', 'CE / RoHS Documentation Verification']
   },
   {
@@ -86,7 +86,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
     title: 'Agri-Tech & Food Processing',
     subtitle: 'Precision Farming Tools, Grain Storage, Organic Fertilizers, Irrigation',
     description: 'Modernizing smallholder and commercial farming ecosystems with drip irrigation, cold storage hubs, organic soil enhancers, and post-harvest preservation technology.',
-    growthRate: '+14.1% Annual Market CAGR',
+    growthRate: 'Priority Sector',
     highDemandProducts: [
       'Solar Cold Hubs for Fruit & Vegetable Storage',
       'Drip & Micro-Sprinkler Irrigation Equipment',
@@ -94,7 +94,7 @@ export const INDUSTRY_SECTORS: IndustrySector[] = [
       'Grain Drying Silos & Vacuum Storage Bags',
       'Feed Milling & Pelleting Machinery'
     ],
-    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire", 'Senegal', 'Togo'],
+    targetAfricanMarkets: ['Nigeria', 'Ghana', "Côte d'Ivoire", 'Togo'],
     keyRegulatoryChecklist: ['Ministry of Agriculture Fertilizer Approvals', 'Plant Quarantine Inspection Protocols', 'GSA Food Contact Material Standards', 'UEMOA Agro-Chemical Harmonized List']
   }
 ];

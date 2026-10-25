@@ -169,13 +169,13 @@ export const CountryDossierModal: React.FC<CountryDossierModalProps> = ({
           <div className="p-4 rounded-xl bg-gradient-to-r from-amber-500/10 to-transparent border border-amber-500/20 flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
               <div className="text-[10px] font-mono-telemetry uppercase text-amber-400">
-                AUDITED IN-COUNTRY DISTRIBUTION CHANNELS
+                DISTRIBUTOR SOURCING
               </div>
               <div className="text-base font-bold text-white mt-0.5">
                 {market.distributorNetworkCount}
               </div>
               <div className="text-xs text-slate-400 mt-0.5">
-                Direct access to wholesalers, modern supermarket buyers, and commercial contractors.
+                We source and verify distributors in person for each client and product.
               </div>
             </div>
 
